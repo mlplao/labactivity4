@@ -10,7 +10,11 @@ export default function Dashboard() {
       <Text>Welcome to the Dashboard!</Text>
       <Button
         title="Go to Register"
-        onPress={() => router.push('/')}
+        onPress={() => router.push('/register')}
+      />
+      <Button
+        title="Go to User List"
+        onPress={() => router.push('/UserListPage')}
       />
     </View>
   );

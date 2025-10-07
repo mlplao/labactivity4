@@ -1,6 +1,6 @@
 from django.urls import path
-from .views import UserCreateView
+from .views import UserListCreate
 
 urlpatterns = [
-    path('api/users/', UserCreateView.as_view(), name='user-create'),
+    path('api/users/', UserListCreate.as_view(), name='user-create'),
 ]
